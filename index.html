@@ -127,7 +127,7 @@ footer{color:var(--mut);font-size:15px}
 </main>
 
 <script>
-{
+(function(){"use strict";
 /* ty: radio | check | area | text.  oth: adds an "Otro" field.  max: most options that can be ticked */
 const IMP=["Nada","Menos de 200 €","200–500 €","500–1.000 €","1.000–2.000 €","Más de 2.000 €","No lo sé"];
 const S=[
@@ -295,7 +295,7 @@ $("reset").addEventListener("click",()=>{
  form.reset();try{localStorage.removeItem(KEY)}catch(e){}
  copyBox.style.display="none";msg.className="msg";update();
 });
-}
+})();
 </script>
 </body>
 </html>
